@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\APFD_20.jpg",
+      "source": "APFD_20.jpg",
       "classes": [
         "crack"
       ],
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\APFD_05.jpg",
+      "source": "APFD_05.jpg",
       "classes": [
         "crack"
       ],
@@ -52,7 +52,7 @@
     },
     {
       "file": "sample_03_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\APVD_17.jpg",
+      "source": "APVD_17.jpg",
       "classes": [
         "crack"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\APVD_08.jpg",
+      "source": "APVD_08.jpg",
       "classes": [
         "crack"
       ],
@@ -102,7 +102,7 @@
     },
     {
       "file": "sample_05_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\CPFD_18.jpg",
+      "source": "CPFD_18.jpg",
       "classes": [
         "crack"
       ],
@@ -127,7 +127,7 @@
     },
     {
       "file": "sample_06_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\CPFD_16.jpg",
+      "source": "CPFD_16.jpg",
       "classes": [
         "crack"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "file": "sample_07_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\CPFD_05.jpg",
+      "source": "CPFD_05.jpg",
       "classes": [
         "crack"
       ],
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\APFD_03.jpg",
+      "source": "APFD_03.jpg",
       "classes": [
         "crack"
       ],
@@ -202,7 +202,7 @@
     },
     {
       "file": "sample_09_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\CPVD_02.jpg",
+      "source": "CPVD_02.jpg",
       "classes": [
         "crack"
       ],
@@ -227,7 +227,7 @@
     },
     {
       "file": "sample_10_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/NHA12D/images\\APVD_10.jpg",
+      "source": "APVD_10.jpg",
       "classes": [
         "crack"
       ],
